@@ -8,7 +8,7 @@
 # boots everything as an OTP release.
 FROM erlang:29 AS build
 
-COPY --from=ghcr.io/gleam-lang/gleam:v1.19.2-scratch /bin/gleam /bin/gleam
+COPY --from=ghcr.io/gleam-lang/gleam:v1.20.0-scratch /bin/gleam /bin/gleam
 
 WORKDIR /build
 
